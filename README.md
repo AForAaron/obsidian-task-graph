@@ -34,8 +34,6 @@ esbuild.config.mjs  构建配置
 
 只读写你 vault 内的 Markdown 文件，不联网。任务依赖以 Markdown 语法表达，卸载插件不会损坏笔记内容。
 
-<!-- readme-skeleton: 顶部为统一骨架，其下为原文，未删减 -->
-
 ---
 
 
